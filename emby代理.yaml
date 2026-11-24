@@ -16,8 +16,8 @@ payload:
 - DOMAIN-SUFFIX,emby.my
 - DOMAIN-SUFFIX,apple-cdn.net
 #cc
-- DOMAIN-SUFFIX,coemn.com
-- DOMAIN-SUFFIX,carryz.net
+#- DOMAIN-SUFFIX,coemn.com
+#- DOMAIN-SUFFIX,carryz.net
 #emos
 - DOMAIN-SUFFIX,emos.best
 #nya
@@ -41,9 +41,6 @@ payload:
 - DOMAIN-SUFFIX,saturdayent.top
 #steven115
 - DOMAIN-SUFFIX,278612356.xyz
-- IP-CIDR,103.118.245.1/32
-#大西瓜前端
-- DOMAIN-SUFFIX,yuntv.de
 #xiaov的ro 115前端
 - DOMAIN-SUFFIX,xiaov8.com
 #nodereel 115前端
