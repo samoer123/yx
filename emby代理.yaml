@@ -56,6 +56,9 @@ payload:
 - DOMAIN-SUFFIX,emby.wtf
 #辰辰
 - DOMAIN-SUFFIX,wybcs.work
+#非越
+- DOMAIN-SUFFIX,sfcj.org
+- DOMAIN-SUFFIX,media.emby.pro
 #emby和需要挂梯的 非443 80端口
 #大v
 - DOMAIN-SUFFIX,viclub.top
