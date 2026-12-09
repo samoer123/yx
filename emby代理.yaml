@@ -8,8 +8,6 @@ payload:
 - DOMAIN-SUFFIX,xxlb.net
 #守候lite
 - DOMAIN-SUFFIX,cn2gias.uk
-#shrek
-- DOMAIN,public.shrekmedia.org
 #hohai
 - DOMAIN-SUFFIX,hohai.eu.org
 #月饼
