@@ -58,6 +58,8 @@ cc
 #非越
 - DOMAIN-SUFFIX,sfcj.org
 - DOMAIN-SUFFIX,media.emby.pro
+#予初
+- DOMAIN-SUFFIX,yuchu.tv
 #emby和需要挂梯的 非443 80端口
 #大v
 - DOMAIN-SUFFIX,viclub.top
