@@ -13,7 +13,7 @@ payload:
 #月饼
 - DOMAIN-SUFFIX,emby.my
 - DOMAIN-SUFFIX,louyumingdeshizhu.com
-cc
+#cc
 - DOMAIN-SUFFIX,ccemby.eu.org
 #emos
 - DOMAIN-SUFFIX,emos.best
