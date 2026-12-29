@@ -11,3 +11,5 @@ payload:
 - DOMAIN,eb.framebase.top
 #rose
 - DOMAIN,roseveil.emby.xiaov8.com
+#emby小群lxsdtv
+- DOMAIN-SUFFIX,lxsd.top
