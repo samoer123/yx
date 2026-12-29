@@ -13,3 +13,5 @@ payload:
 - DOMAIN,roseveil.emby.xiaov8.com
 #emby小群lxsdtv
 - DOMAIN-SUFFIX,lxsd.top
+#steven cdn
+- DOMAIN,cdn.278612356.xyz
