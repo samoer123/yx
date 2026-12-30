@@ -32,8 +32,6 @@ payload:
 - DOMAIN,emby.younoyes.com
 #paul
 - DOMAIN-SUFFIX,imetyou.top
-#垃圾115前端
-- DOMAIN-SUFFIX,emby.moe
 #sdl
 - DOMAIN-SUFFIX,saturdayent.top
 #steven115
