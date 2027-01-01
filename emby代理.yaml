@@ -42,8 +42,6 @@ payload:
 - DOMAIN-SUFFIX,nookreel.com
 #帧界115挂梯
 - DOMAIN,emby13.framebase.top
-#蜗牛 115前端
-- DOMAIN-SUFFIX,ykvip.net
 #起点站
 - DOMAIN-SUFFIX,28.al
 - DOMAIN-SUFFIX,startspoint.com
