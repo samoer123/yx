@@ -45,17 +45,12 @@ payload:
 #起点站
 - DOMAIN-SUFFIX,28.al
 - DOMAIN-SUFFIX,startspoint.com
-#nox
-- DOMAIN-SUFFIX,vegatela.com
 #这只猫
 - DOMAIN-SUFFIX,covh.eu.org
 #终点站
 - DOMAIN-SUFFIX,emby.wtf
 #辰辰
 - DOMAIN-SUFFIX,wybcs.work
-#非越
-- DOMAIN-SUFFIX,sfcj.org
-- DOMAIN-SUFFIX,media.emby.pro
 #予初
 - DOMAIN-SUFFIX,yuchu.tv
 #emby和需要挂梯的 非443 80端口
